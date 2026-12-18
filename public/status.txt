@@ -1,4 +1,4 @@
-generated_utc=2026-12-17T16:11:21.210162+00:00
+generated_utc=2026-12-18T16:11:42.831814+00:00
 candidate_channels_with_current_or_future_programmes=677
 previous_channels_with_current_or_future_programmes=615
 preserved_channels_from_previous=2
